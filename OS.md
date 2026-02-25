@@ -14,7 +14,7 @@ The app can be downloaded in two ways:
 - via the RosePad exe/msi installers from the GitHub repo
 In both ways, RosePad should work out of the box without extra steps.
 
-#### 2.1 Troubleshooting
+#### 2.1. Troubleshooting
 There is a chance you might not have full functionality or integration with Windows when downloaded via the exe installer, so in that case, I could recommend using the msi one.
 
 ### 3. MacOS
